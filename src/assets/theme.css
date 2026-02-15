@@ -1,0 +1,18 @@
+:root {
+    /* 背景 */
+    --bg-main: linear-gradient(135deg, #141e30, #243b55);
+
+    /* 玻璃 */
+    --glass-bg: rgba(255, 255, 255, 0.14);
+    --glass-border: rgba(255, 255, 255, 0.25);
+
+    /* 文本 */
+    --text-primary: #ffffff;
+    --text-secondary: rgba(255, 255, 255, 0.7);
+
+    /* 阴影 */
+    --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.4);
+
+    /* 圆角 */
+    --radius-lg: clamp(16px, 2vw, 24px);
+}
